@@ -1,0 +1,161 @@
+2026-02-23 15:42:15 - ichapurti_app - INFO - [<module>:1242] - ============================================================
+2026-02-23 15:42:15 - ichapurti_app - INFO - [<module>:1243] - Flask Application Starting
+2026-02-23 15:42:15 - ichapurti_app - INFO - [<module>:1244] - Server: 0.0.0.0:5000
+2026-02-23 15:42:15 - ichapurti_app - INFO - [<module>:1245] - Environment: development
+2026-02-23 15:42:15 - ichapurti_app - INFO - [<module>:1246] - ============================================================
+2026-02-23 15:42:57 - ichapurti_app - INFO - [<module>:1242] - ============================================================
+2026-02-23 15:42:57 - ichapurti_app - INFO - [<module>:1243] - Flask Application Starting
+2026-02-23 15:42:57 - ichapurti_app - INFO - [<module>:1244] - Server: 0.0.0.0:5000
+2026-02-23 15:42:57 - ichapurti_app - INFO - [<module>:1245] - Environment: development
+2026-02-23 15:42:57 - ichapurti_app - INFO - [<module>:1246] - ============================================================
+2026-02-23 15:44:03 - ichapurti_app - INFO - [<module>:1242] - ============================================================
+2026-02-23 15:44:03 - ichapurti_app - INFO - [<module>:1243] - Flask Application Starting
+2026-02-23 15:44:03 - ichapurti_app - INFO - [<module>:1244] - Server: 0.0.0.0:5000
+2026-02-23 15:44:03 - ichapurti_app - INFO - [<module>:1245] - Environment: development
+2026-02-23 15:44:03 - ichapurti_app - INFO - [<module>:1246] - ============================================================
+2026-02-23 16:00:26 - ichapurti_app - WARNING - [admin_login:512] - Login attempt with invalid email format: admin@123..., IP: 127.0.0.1
+2026-02-23 16:01:52 - ichapurti_app - ERROR - [admin_login:544] - Database error during admin login: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+Traceback (most recent call last):
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\app.py", line 523, in admin_login
+    conn = get_connection()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\db.py", line 8, in get_connection
+    return mysql.connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\pooling.py", line 294, in connect
+    return MySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 164, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\abstracts.py", line 1181, in connect
+    self._open_connection()
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 572, in _open_connection
+    self._do_auth(
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 309, in _do_auth
+    self._auth_switch_request(username, password)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 366, in _auth_switch_request
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-23 16:02:01 - ichapurti_app - ERROR - [admin_login:544] - Database error during admin login: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+Traceback (most recent call last):
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\app.py", line 523, in admin_login
+    conn = get_connection()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\db.py", line 8, in get_connection
+    return mysql.connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\pooling.py", line 294, in connect
+    return MySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 164, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\abstracts.py", line 1181, in connect
+    self._open_connection()
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 572, in _open_connection
+    self._do_auth(
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 309, in _do_auth
+    self._auth_switch_request(username, password)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 366, in _auth_switch_request
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-23 16:15:05 - ichapurti_app - INFO - [<module>:1242] - ============================================================
+2026-02-23 16:15:05 - ichapurti_app - INFO - [<module>:1243] - Flask Application Starting
+2026-02-23 16:15:05 - ichapurti_app - INFO - [<module>:1244] - Server: 0.0.0.0:5000
+2026-02-23 16:15:05 - ichapurti_app - INFO - [<module>:1245] - Environment: development
+2026-02-23 16:15:05 - ichapurti_app - INFO - [<module>:1246] - ============================================================
+2026-02-23 16:16:34 - ichapurti_app - ERROR - [admin_login:544] - Database error during admin login: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+Traceback (most recent call last):
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\app.py", line 523, in admin_login
+    conn = get_connection()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\db.py", line 8, in get_connection
+    return mysql.connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\pooling.py", line 294, in connect
+    return MySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 164, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\abstracts.py", line 1181, in connect
+    self._open_connection()
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 572, in _open_connection
+    self._do_auth(
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 309, in _do_auth
+    self._auth_switch_request(username, password)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 366, in _auth_switch_request
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-23 16:17:15 - ichapurti_app - ERROR - [admin_login:544] - Database error during admin login: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+Traceback (most recent call last):
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\app.py", line 523, in admin_login
+    conn = get_connection()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\Downloads\ichapurti_professional\app\backend\db.py", line 8, in get_connection
+    return mysql.connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\pooling.py", line 294, in connect
+    return MySQLConnection(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 164, in __init__
+    self.connect(**kwargs)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\abstracts.py", line 1181, in connect
+    self._open_connection()
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 572, in _open_connection
+    self._do_auth(
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 309, in _do_auth
+    self._auth_switch_request(username, password)
+  File "C:\Users\sai\AppData\Roaming\Python\Python311\site-packages\mysql\connector\connection.py", line 366, in _auth_switch_request
+    raise get_exception(packet)
+mysql.connector.errors.ProgrammingError: 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-23 16:21:00 - ichapurti_app - INFO - [<module>:1242] - ============================================================
+2026-02-23 16:21:00 - ichapurti_app - INFO - [<module>:1243] - Flask Application Starting
+2026-02-23 16:21:00 - ichapurti_app - INFO - [<module>:1244] - Server: 0.0.0.0:5000
+2026-02-23 16:21:00 - ichapurti_app - INFO - [<module>:1245] - Environment: development
+2026-02-23 16:21:00 - ichapurti_app - INFO - [<module>:1246] - ============================================================
+2026-03-04 15:25:16 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 15:25:16 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 15:25:16 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 15:25:16 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 15:25:16 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 15:27:35 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 15:27:35 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 15:27:35 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 15:27:35 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 15:27:35 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 15:32:07 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 15:32:07 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 15:32:07 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 15:32:07 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 15:32:07 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 18:16:58 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 18:16:58 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 18:16:58 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 18:16:58 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 18:16:58 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 18:17:40 - ichapurti_app - INFO - [<module>:358] - [INFO] Development session configuration loaded
+2026-03-04 18:17:40 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 18:17:40 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 18:17:40 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 18:17:40 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 18:17:40 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 18:19:51 - ichapurti_app - INFO - [admin_login:610] - Admin login successful - Email: admin@gmail.com, IP: 127.0.0.1
+2026-03-04 18:23:40 - ichapurti_app - INFO - [<module>:358] - [INFO] Development session configuration loaded
+2026-03-04 18:23:40 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 18:23:40 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 18:23:40 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 18:23:40 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 18:23:40 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 18:25:35 - ichapurti_app - INFO - [<module>:358] - [INFO] Development session configuration loaded
+2026-03-04 18:25:35 - ichapurti_app - INFO - [<module>:1369] - ============================================================
+2026-03-04 18:25:35 - ichapurti_app - INFO - [<module>:1370] - Flask Application Starting
+2026-03-04 18:25:35 - ichapurti_app - INFO - [<module>:1371] - Server: 0.0.0.0:5000
+2026-03-04 18:25:35 - ichapurti_app - INFO - [<module>:1372] - Environment: development
+2026-03-04 18:25:35 - ichapurti_app - INFO - [<module>:1373] - ============================================================
+2026-03-04 18:28:28 - ichapurti_app - INFO - [<module>:359] - [INFO] Development session configuration loaded
+2026-03-04 18:28:28 - ichapurti_app - INFO - [<module>:1370] - ============================================================
+2026-03-04 18:28:28 - ichapurti_app - INFO - [<module>:1371] - Flask Application Starting
+2026-03-04 18:28:28 - ichapurti_app - INFO - [<module>:1372] - Server: 0.0.0.0:5000
+2026-03-04 18:28:28 - ichapurti_app - INFO - [<module>:1373] - Environment: development
+2026-03-04 18:28:28 - ichapurti_app - INFO - [<module>:1374] - ============================================================
+2026-03-04 19:25:08 - ichapurti_app - INFO - [<module>:359] - [INFO] Development session configuration loaded
+2026-03-04 20:22:08 - ichapurti_app - INFO - [<module>:359] - [INFO] Development session configuration loaded
